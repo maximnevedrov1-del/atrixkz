@@ -7,26 +7,26 @@ Atrix Kazakhstan — единственный официальный дистр�
 ## Продуктовая линейка
 
 ### VACOMEGAS220F — Omega Supreme Plus 230V ESD Safe
-- Цена: 489 000 тг (с НДС 12%)
+- Цена: 489 000 тг (с НДС 16%)
 - Применение: IT/ЦОД, серверные комнаты, медицина, нефтегаз
 - Сертификаты: TÜV Rheinland ESD IEC 61340-5-1, CE, UKCA
 - URL: https://atrixkz.kz/vacomegas220f.html
 
 ### VACOMEGAUM2F — Omega Supreme Plus CLASS H14 ULPA
-- Цена: 882 000 тг (с НДС 12%)
+- Цена: 882 000 тг (с НДС 16%)
 - Применение: фармацевтика, опасная пыль, медицина, нефтегаз, горнодобыча
 - Сертификаты: TÜV Rheinland CLASS H No. T 72190532 01, IEC/EN 60335-2-69 Annex AA
 - Технология: Immediate Containment (патент США No.7 048 773)
 - URL: https://atrixkz.kz/vacomegaum2f.html
 
 ### VACO22VESD — Omega Cordless ESD Vacuum 22V (беспроводной)
-- Цена: 887 000 тг (с НДС 12%)
+- Цена: 887 000 тг (с НДС 16%)
 - Применение: выездной IT-сервис, банки, банкоматы ATM, телеком
 - Сертификаты: ESD Safe IEC 61340-5-1, TÜV Rheinland
 - URL: https://atrixkz.kz/vaco22vesd.html
 
 ### VACO22VDC — Omega Cordless ULPA 22V (беспроводной)
-- Цена: 957 000 тг (с НДС 12%)
+- Цена: 957 000 тг (с НДС 16%)
 - Применение: дезинсекция, pest control, выездные работы с опасной пылью
 - Технология: Immediate Containment (патент США No.7 048 773), ULPA 99.999%
 - URL: https://atrixkz.kz/vaco22vdc.html
