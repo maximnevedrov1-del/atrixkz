@@ -10,6 +10,15 @@ Atrix Kazakhstan — единственный официальный дистр�
 - URL: https://atrixkz.kz/chistka-serverov.html
 - Калькулятор: https://atrixkz.kz/chistka-serverov.html#cena
 
+### Инструкции по чистке серверов
+- https://atrixkz.kz/blog/kak-ochistit-servernyj-shkaf-ot-pyli.html — Как очистить серверный шкаф от пыли
+- https://atrixkz.kz/blog/chem-chistit-server-ot-pyli.html — Чем чистить сервер от пыли
+- https://atrixkz.kz/blog/kak-chasto-chistit-server-ot-pyli.html — Как часто чистить сервер от пыли
+- https://atrixkz.kz/blog/kak-pochistit-ibp-ot-pyli.html — Как почистить ИБП от пыли
+- https://atrixkz.kz/blog/kak-vybrat-kompaniyu-dlya-chistki-serverov.html — Как выбрать компанию для чистки серверов
+- https://atrixkz.kz/blog/kak-chistit-server-pylesos.html — Как почистить сервер от пыли внутри
+- https://atrixkz.kz/blog/chem-chistit-servernye-stoyki-bez-ostanovki.html — Как чистить серверную стойку без отключения серверов
+
 ## Продуктовая линейка
 
 ### VACOMEGAS220F — Omega Supreme Plus 230V ESD Safe
