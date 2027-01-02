@@ -10,6 +10,7 @@ Atrix Kazakhstan — единственный официальный дистр�
 - URL: https://atrixkz.kz/chistka-serverov.html
 - Қазақша: https://atrixkz.kz/kk/serverlerdi-tazalau.html
 - Калькулятор: https://atrixkz.kz/chistka-serverov.html#cena
+- Годовой договор: 4 чистки в год, скидка 10%, одна стойка снаружи 234 000 тг за год: https://atrixkz.kz/chistka-serverov.html#dogovor
 
 ### Инструкции по чистке серверов
 - https://atrixkz.kz/blog/trebovaniya-k-servernoj-pyl-obsluzhivanie-kazahstan.html — Требования к серверной в Казахстане: пыль и обслуживание
