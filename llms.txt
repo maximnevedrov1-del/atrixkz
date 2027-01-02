@@ -12,6 +12,9 @@ Atrix Kazakhstan — единственный официальный дистр�
 - Калькулятор: https://atrixkz.kz/chistka-serverov.html#cena
 
 ### Инструкции по чистке серверов
+- https://atrixkz.kz/blog/trebovaniya-k-servernoj-pyl-obsluzhivanie-kazahstan.html — Требования к серверной в Казахстане: пыль и обслуживание
+- https://atrixkz.kz/blog/garantiya-na-server-i-pyl.html — Пыль и гарантия на сервер: могут ли отказать в ремонте
+- https://atrixkz.kz/blog/chistka-serverov-posle-remonta.html — Чистка серверов после ремонта и стройки: что делать с пылью
 - https://atrixkz.kz/blog/chem-chistit-servernuyu-komnatu.html — Уборка серверной комнаты: полное руководство
 - https://atrixkz.kz/blog/esd-zashchita-tsod.html — Статическое электричество в серверной: что опасно, а что нет
 - https://atrixkz.kz/blog/pylesos-dlya-servernoj-komnaty.html — Какой пылесос выбрать для серверной
